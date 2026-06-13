@@ -12,17 +12,23 @@
 // two variable read_csv
 // this is being done, so as to design a basic regression engine implementing simple regression function
 
+// a struct reg_props designed to store the values of the dataframe
 struct reg_props {
-  int len;
-  int* arr1;
-  int* arr2;
-  int tot_x1, tot_x2;
-  double m_x1, m_x2;
-  double numer, denom;
-  double eq_m, eq_c;
+  int len; //length of the file
+  int* arr1; //independent variable
+  int* arr2; //dependent variable
+  int tot_x1, tot_x2; //total of x and y resp.
+  double m_x1, m_x2; // mean of x and y resp.
+  double numer, denom; // numer and denom formulae 
+  double eq_m, eq_c; // eqn values of m and c.
 };
 
 struct reg_props read_csv(char* arr) {
+  /*
+   * This function first initializes an empty struct reg_props variable.
+   * Then the filename it accepted, it initializes it using a FILE pointer in read mode.
+   * In its first iteration, moving line by line, the length is calculated.
+   */
   struct reg_props s = {0, NULL, NULL, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0};
   char buffer[100];
   int x1, x2 = 0;
