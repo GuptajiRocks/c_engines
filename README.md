@@ -11,6 +11,18 @@ C language to understand how stuff works at the basic level.
 <td>read\_csv() and Simple Linear Regresssion (int)</td>
 <td>Implemented - Apr 10 '26</td>
 </tr>
+<tr>
+<td>PCIe Project: Phase 1</td>
+<td>Implemented - Jun 13 '26</td>
+</tr>
+<tr>
+<td>HEIC Viewer for Ubuntu</td>
+<td>Implemented - Jul 10 '26</td>
+</tr>
+<tr>
+<td>Linux Headers: touch</td>
+<td>Implemented - Nov 1 '26</td>
+</tr>
 </table>
 
 
