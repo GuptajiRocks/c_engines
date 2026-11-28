@@ -23,6 +23,18 @@ C language to understand how stuff works at the basic level.
 <td>Linux Headers: touch</td>
 <td>Implemented - Nov 1 '26</td>
 </tr>
+<tr>
+<td>PDF Compressor in C++</td>
+<td>Implemented - Nov 27 '26</td>
+</tr>
+<tr>
+<td>Linux Headers: cat</td>
+<td>Implemented - Nov 27 '26</td>
+</tr>
+<tr>
+<td>RRTS Premium Passenger Seat Algorithm</td>
+<td>Implemented - Nov 27 '26</td>
+</tr>
 </table>
 
 
